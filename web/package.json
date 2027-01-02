@@ -51,7 +51,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.5.3",
     "fast-check": "^4.10.2",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "msw": "^2.15.0",
     "tailwindcss": "^4",
     "typescript": "^6",
